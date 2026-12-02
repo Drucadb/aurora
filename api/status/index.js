@@ -18,13 +18,6 @@ const SERVICES_TO_CHECK = [
     checkMethod: 'GET', 
     timeout: 8000 
   },
-  { 
-    id: 'api', 
-    name: 'API de status', 
-    url: process.env.STATUS_API_URL || 'https://aurora-plum.vercel.app/api/status', 
-    checkMethod: 'GET', 
-    timeout: 8000 
-  }
 ];
 
 function getIncidents() {
@@ -160,6 +153,10 @@ function getOverallStatus(services) {
   return 'operational';
 }
 
+function isMaintenanceEnabled() {
+  return String(process.env.STATUS_MAINTENANCE || '').toLowerCase() === 'true';
+}
+
 // ===== GERAR UPTIME (Histórico de 30 dias) =====
 function generateUptimeData(services, days = 30) {
   const data = [];
@@ -209,7 +206,11 @@ export default async function handler(req, res) {
     };
   });
 
-  const overall = getOverallStatus(services);
+  // STATUS_MAINTENANCE=true força o site a exibir manutenção.
+  // Isso é útil durante deploys, ajustes ou indisponibilidade planejada.
+  const overall = isMaintenanceEnabled()
+    ? 'maintenance'
+    : getOverallStatus(services);
 
   const messages = {
     operational: 'Todos os serviços estão funcionando normalmente. ✅',
@@ -225,6 +226,7 @@ export default async function handler(req, res) {
     service: 'Aurora Premium',
     overall,
     maintenance: overall === 'maintenance',
+    maintenanceMode: isMaintenanceEnabled(),
     message: process.env.STATUS_MESSAGE || messages[overall] || 'Status atualizado.',
     updatedAt: new Date().toISOString(),
     services,
