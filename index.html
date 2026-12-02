@@ -103,6 +103,10 @@
       background: rgba(143,240,187,.08);
     }
     .status i { width: 7px; height: 7px; border-radius: 50%; background: var(--success); box-shadow: 0 0 12px var(--success); }
+    .status.is-maintenance { color: var(--gold); border-color: rgba(245,212,135,.28); background: rgba(245,212,135,.09); }
+    .status.is-maintenance i { background: var(--gold); box-shadow: 0 0 12px var(--gold); }
+    .status.is-outage { color: #ff9dba; border-color: rgba(255,157,186,.28); background: rgba(255,157,186,.09); }
+    .status.is-outage i { background: #ff6f9a; box-shadow: 0 0 12px #ff6f9a; }
 
     main { padding: 64px 0 54px; }
 
@@ -279,7 +283,7 @@
         <span class="brand-mark">✦</span>
         <span class="brand-copy"><strong>Aurora Christmas</strong><span>Experiência especial de Natal</span></span>
       </a>
-      <div class="status"><i></i> Manutenção programada</div>
+      <div id="status-badge" class="status" aria-live="polite"><i></i> Verificando status...</div>
     </div>
   </header>
 
@@ -330,7 +334,7 @@
     /*
       TROQUE SOMENTE O TEXTO ABAIXO PARA USAR OUTRA IMAGEM.
       Exemplos:
-      const IMAGE_URL = 'https://seusite.com/minha-imagem.jpg';
+      const IMAGE_URL = 'https://media.discordapp.net/attachments/1559184986610081823/1577822154278445197/image.png?ex=6b11f4e4&is=6b10a364&hm=e44a87d25a4e6e1dabb6f833cd565659447c3659a77617ae38d23c0daab6fe54&format=webp&quality=lossless&width=1024&height=679';
       const IMAGE_URL = 'https://i.imgur.com/exemplo.png';
 
       O endereço precisa ser um link direto para a imagem (JPG, PNG, WEBP ou GIF).
@@ -348,6 +352,45 @@
         maintenanceImage.src = DEFAULT_IMAGE_URL;
       }
     });
+
+    // Rota da API que controla o status mostrado no site.
+    const STATUS_API_URL = '/api/status';
+    const statusBadge = document.getElementById('status-badge');
+
+    function updateStatusBadge(label, state) {
+      statusBadge.classList.remove('is-maintenance', 'is-outage', 'is-operational');
+      statusBadge.classList.add(`is-${state}`);
+      statusBadge.innerHTML = `<i></i> ${label}`;
+    }
+
+    async function loadSiteStatus() {
+      try {
+        const response = await fetch(STATUS_API_URL, {
+          method: 'GET',
+          cache: 'no-store',
+          headers: { Accept: 'application/json' }
+        });
+
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+        const data = await response.json();
+
+        if (data.maintenance === true || data.overall === 'maintenance') {
+          updateStatusBadge('Em manutenção', 'maintenance');
+        } else if (data.overall === 'outage') {
+          updateStatusBadge('Indisponível', 'outage');
+        } else {
+          updateStatusBadge('Operacional', 'operational');
+        }
+      } catch (error) {
+        // Se a API não responder, usa manutenção como fallback seguro.
+        updateStatusBadge('Em manutenção', 'maintenance');
+        console.warn('Não foi possível consultar o status:', error);
+      }
+    }
+
+    loadSiteStatus();
+    setInterval(loadSiteStatus, 60000);
   </script>
 </body>
 </html>
