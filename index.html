@@ -302,7 +302,7 @@
 
         <div class="visual-card">
           <div class="visual-label"><span>Voltaremos em breve</span><strong>Boas festas ✦</strong></div>
-          <img class="monkey" src="https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?auto=format&fit=crop&w=1000&q=88" alt="Macaco sentado olhando para a câmera" />
+          <img id="maintenance-image" class="monkey" src="https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?auto=format&fit=crop&w=1000&q=88" alt="Imagem da página de manutenção" />
           <div class="visual-caption"><strong>Um pequeno intervalo.</strong> Em breve estaremos de volta com tudo renovado e ainda mais bonito.</div>
         </div>
       </section>
@@ -325,5 +325,29 @@
   <footer>
     <div class="shell footer-inner"><span>© 2026 <strong>Aurora Christmas</strong>. Todos os direitos reservados.</span><span>Feito com cuidado em Trindade, Pernambuco.</span></div>
   </footer>
+
+  <script>
+    /*
+      TROQUE SOMENTE O TEXTO ABAIXO PARA USAR OUTRA IMAGEM.
+      Exemplos:
+      const IMAGE_URL = 'https://seusite.com/minha-imagem.jpg';
+      const IMAGE_URL = 'https://i.imgur.com/exemplo.png';
+
+      O endereço precisa ser um link direto para a imagem (JPG, PNG, WEBP ou GIF).
+    */
+    const IMAGE_URL = 'https://media.discordapp.net/attachments/1559184986610081823/1577822154278445197/image.png?ex=6b11f4e4&is=6b10a364&hm=e44a87d25a4e6e1dabb6f833cd565659447c3659a77617ae38d23c0daab6fe54&format=webp&quality=lossless&width=1024&height=679';
+    const DEFAULT_IMAGE_URL = 'https://media.discordapp.net/attachments/1559184986610081823/1577822154278445197/image.png?ex=6b11f4e4&is=6b10a364&hm=e44a87d25a4e6e1dabb6f833cd565659447c3659a77617ae38d23c0daab6fe54&format=webp&quality=lossless&width=1024&height=679';
+    const maintenanceImage = document.getElementById('maintenance-image');
+
+    if (IMAGE_URL.trim()) {
+      maintenanceImage.src = IMAGE_URL.trim();
+    }
+
+    maintenanceImage.addEventListener('error', () => {
+      if (maintenanceImage.src !== DEFAULT_IMAGE_URL) {
+        maintenanceImage.src = DEFAULT_IMAGE_URL;
+      }
+    });
+  </script>
 </body>
 </html>
